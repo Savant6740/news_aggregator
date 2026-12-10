@@ -1,9 +1,8 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "downloaded": [
     "Business Line",
     "Business Standard",
-    "Economic Times",
     "Financial Express",
     "Hindustan Times",
     "Indian Express",
@@ -11,17 +10,2747 @@
     "The Hindu",
     "Times of India"
   ],
-  "articles": [],
+  "articles": [
+    {
+      "headline": "Financial Express Daily Edition Overview",
+      "summary": "Today's edition of Financial Express covers various national, economic, and business news updates across multiple pages.",
+      "category": "Economy",
+      "page": 1,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "eb1772dc"
+    },
+    {
+      "headline": "Market Trends and Economic Updates",
+      "summary": "Financial Express reports on ongoing economic developments, market indicators, and corporate business news.",
+      "category": "Business",
+      "page": 3,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "5ed76ad2"
+    },
+    {
+      "headline": "Corporate Policy and Industry Updates",
+      "summary": "Key updates on regulatory changes, corporate earnings, and industry performance reported in today's edition.",
+      "category": "Business",
+      "page": 6,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "b26a8b51"
+    },
+    {
+      "headline": "Macroeconomic Indicators and Financial Policy",
+      "summary": "Analysis of monetary policies, inflation trends, and fiscal measures affecting the broader economy.",
+      "category": "Economy",
+      "page": 7,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "b00d49b4"
+    },
+    {
+      "headline": "Banking and Financial Sector Developments",
+      "summary": "Reports on banking sector performance, credit growth, and regulatory actions by financial authorities.",
+      "category": "Economy",
+      "page": 8,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "43be9ebc"
+    },
+    {
+      "headline": "Infrastructure and Development Projects",
+      "summary": "Updates on key infrastructure initiatives, public investments, and urban development across the country.",
+      "category": "Infrastructure",
+      "page": 10,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 10,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "da063d74"
+    },
+    {
+      "headline": "Global Markets and International Trade",
+      "summary": "Overview of international economic trends, global trade agreements, and foreign market movements.",
+      "category": "World",
+      "page": 12,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "ed82d0a5"
+    },
+    {
+      "headline": "Technology and Innovation Sector News",
+      "summary": "Coverage of advancements in technology, digital infrastructure, and corporate tech developments.",
+      "category": "Technology",
+      "page": 18,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 18,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "e55d0afb"
+    },
+    {
+      "headline": "Energy Sector and Commodity Markets",
+      "summary": "Latest reports on energy prices, commodity trading, and supply chain updates affecting industries.",
+      "category": "Business",
+      "page": 21,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 21,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "79d8e896"
+    },
+    {
+      "headline": "Stock Market and Investment Analysis",
+      "summary": "Comprehensive review of equity markets, mutual funds, and investment strategies for financial readers.",
+      "category": "Business",
+      "page": 24,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146275",
+      "sources": [
+        {
+          "newspaper": "Financial Express",
+          "pdf_filename": "Bangalore_FE_10-12-2026.pdf",
+          "page": 24,
+          "telegram_url": "https://t.me/c/1877410077/146275"
+        }
+      ],
+      "article_id": "3bb40ba9"
+    },
+    {
+      "headline": "Climate, state demands to shape fresh Ganga treaty",
+      "summary": "India and Bangladesh are preparing to renegotiate the 30-year Ganga Water Treaty expiring in 2026. Future terms will be influenced by climate change, decreasing river flows, and state-level demands from Bihar and West Bengal. Bihar has complained of being denied its water share due to siltation, while West Bengal seeks solutions for port navigability and bank erosion.",
+      "category": "Politics",
+      "page": 1,
+      "importance": 9,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "23cb4e86"
+    },
+    {
+      "headline": "Supreme Court rules civic bodies liable for dog bites",
+      "summary": "The Supreme Court ruled that municipal bodies must pay compensation to victims of stray dog attacks if negligence in controlling animal populations is proven. The court stated that ensuring public safety is a non-optional duty of the state. It rejected claims that a lack of resources or funds exempts civic bodies from their financial liability toward injured citizens.",
+      "category": "Law",
+      "page": 1,
+      "importance": 9,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "b60012f0"
+    },
+    {
+      "headline": "Cabinet sets aside ₹30,000-cr for Northeast and Sagarmala 2.0",
+      "summary": "The Union Cabinet approved projects worth ₹30,000 crore to scale up infrastructure. This includes ₹8,000 crore for a new Northeast development scheme and ₹8,872 crore for Sagarmala 2.0 to enhance maritime connectivity. The projects aim to boost cargo handling by 160 million tonnes and attract private investment into heritage tourism and railway connectivity in Jharkhand.",
+      "category": "Infrastructure",
+      "page": 1,
+      "importance": 10,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "19d92f11"
+    },
+    {
+      "headline": "US Fed raises interest rates by 25bps to curb inflation",
+      "summary": "The US Federal Reserve raised its benchmark interest rate by 25 basis points to a range of 4.00%-4.25%. The unanimous decision aims to curb persistent inflation despite calls from President-elect Donald Trump for a rate cut. Economic projections suggest one further rate hike may be needed in 2027 to reach the 2% target, as annual inflation is currently estimated at 2.9%.",
+      "category": "Economy",
+      "page": 1,
+      "importance": 9,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "b56ecbad"
+    },
+    {
+      "headline": "Delhi government identifies 400 acres for Yamuna riverfront project",
+      "summary": "The Delhi government identified 400 acres along the Yamuna's western bank for a development project similar to Ahmedabad's Sabarmati riverfront. The plan includes a 52km stretch featuring cycle tracks, parks, and walking trails. The first phase will focus on a 15km stretch from the Sonia Vihar water treatment plant to Wazirabad, aiming to provide more public green spaces.",
+      "category": "Environment",
+      "page": 3,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "3aeefbd6"
+    },
+    {
+      "headline": "Supreme Court warns Gurugram civic chief over illegal structures",
+      "summary": "The Supreme Court threatened to remove the Gurugram municipal commissioner for failing to stop illegal construction in Sikanderpur, despite previous court orders. The bench noted that a large commercial structure was built even after the area was designated as residential. The court warned that officials must ensure law enforcement or face removal from their positions.",
+      "category": "Law",
+      "page": 4,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "36a47d6c"
+    },
+    {
+      "headline": "Shah praises Delhi Police for ₹1,500 crore drug bust",
+      "summary": "Home Minister Amit Shah congratulated Delhi Police for busting an international drug syndicate and seizing contraband worth over ₹1,500 crore. The operation led to the arrest of three individuals, including two Nigerian nationals, in Chander Vihar. Police seized over 13kg of MDMA and nearly 500kg of semi-processed drugs and chemicals used for manufacturing synthetic narcotics.",
+      "category": "Law",
+      "page": 5,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 5,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "8e5d3d95"
+    },
+    {
+      "headline": "Nipah outbreak in Telangana kills five; containment orders issued",
+      "summary": "An outbreak of the Nipah virus in Telangana's Nalgonda district has resulted in five deaths. Health officials have quarantined 64 people who came in contact with the deceased. Containment zones have been established in four villages, and hospitals are on high alert. The state has ordered strict surveillance and advised neighboring states like Andhra Pradesh to remain vigilant.",
+      "category": "Health",
+      "page": 7,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "834093a7"
+    },
+    {
+      "headline": "Candidates must disclose all criminal convictions, Supreme Court rules",
+      "summary": "The Supreme Court ruled that election candidates must disclose every criminal conviction, regardless of the severity of the sentence or the nature of the crime. The bench stated that voters have a fundamental right to an informed choice about the candidates. Failure to disclose such information could lead to the election being declared null and void under electoral laws.",
+      "category": "Law",
+      "page": 8,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "9dbd7879"
+    },
+    {
+      "headline": "Marital rape challenge final hearing set for January 2027",
+      "summary": "The Supreme Court announced it will commence final hearings on January 12, 2027, to decide the constitutional validity of the marital rape exception in the Indian Penal Code. The court will hear a batch of petitions challenging the current law, which prevents husbands from being prosecuted for non-consensual sex with their adult wives. Separate hearings are set for Karnataka cases.",
+      "category": "Law",
+      "page": 12,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146285",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        }
+      ],
+      "article_id": "c614d3a7"
+    },
+    {
+      "headline": "India's corporate profits rise to 5.2% of GDP amid cost controls",
+      "summary": "The net profit of over 4,000 listed firms rose to 5.2% of India’s GDP in FY26, up from 4.3% in FY24. Gains are driven by financial discipline and leaner cost structures, though higher input costs and weak rural demand pose future risks to sustaining this momentum.",
+      "category": "Economy",
+      "page": 1,
+      "importance": 9,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "d6236ecf"
+    },
+    {
+      "headline": "Tata Motors poised to reclaim second spot in Indian car market",
+      "summary": "Tata Motors is set to overtake Hyundai to become India's second-largest carmaker in 2026. Recent data from dealer associations shows Tata sold nearly 40,000 vehicles in the first 11 months of the year, driven by a strong SUV portfolio and early leadership in the electric vehicle segment.",
+      "category": "Business",
+      "page": 1,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "dbb3df39"
+    },
+    {
+      "headline": "BaRupOn-IRP wins rare earth supply contract over Coal India",
+      "summary": "A consortium of BaRupOn-IRP and US-based IRP Infra Tech has been selected as the lowest bidder to receive 200 tonnes of rare earth raw materials from Irel (India) Ltd. The win secures critical minerals used in high-tech sectors like defense and electronics, beating out state-run Coal India.",
+      "category": "Economy",
+      "page": 2,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "653e629f"
+    },
+    {
+      "headline": "Indian agricultural holdings increase by 15% as land area fragments",
+      "summary": "The latest Agriculture Census reveals that total operational agricultural holdings in India rose by 15% to 161.11 million. However, the total land used for farming decreased, indicating continued fragmentation that presents challenges for farm productivity and mechanization.",
+      "category": "Economy",
+      "page": 2,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "09522a42"
+    },
+    {
+      "headline": "Health ministry mandates registry for autism patients receiving stem cell therapy",
+      "summary": "The Union health ministry has ordered clinics and hospitals to register all patients receiving stem cell therapy for Autism Spectrum Disorder by January 30, 2026. The move aims to curb unproven procedures and ensure better medical oversight for vulnerable patients.",
+      "category": "Health",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "fcc01f7a"
+    },
+    {
+      "headline": "Uruguay seeks to expand India-Mercosur trade pact to 3,000 products",
+      "summary": "Uruguay’s ambassador stated that the country aims to expand its preferential trade agreement with India to at least 3,000 product lines. The expansion would deepen economic ties between India and the Mercosur trade bloc, covering sectors such as fisheries and renewable energy.",
+      "category": "Economy",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "3fe45e17"
+    },
+    {
+      "headline": "Irdai may dilute proposed insurance distribution reforms after industry pushback",
+      "summary": "The Insurance Regulatory and Development Authority of India is considering diluting parts of its proposed distribution reforms. The move follows concerns from insurers and agents regarding commission caps and the impact on the industry’s existing cost structures.",
+      "category": "Business",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "57f53c66"
+    },
+    {
+      "headline": "Alterra looks to increase private climate investment funds in India",
+      "summary": "Alterra, the UAE-backed $30 billion climate investment vehicle, is seeking more investors to expand its clean-energy portfolio in India. The firm has already committed capital across various infrastructure and renewable projects, viewing India as a key market for decarbonization.",
+      "category": "Environment",
+      "page": 3,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "0e50c186"
+    },
+    {
+      "headline": "AI-powered credit platform Oolka raises $45 million in Series B",
+      "summary": "Oolka has secured $45 million in a funding round led by Bessemer Venture Partners and Prosus. The AI-driven platform plans to use the capital to expand its credit management services and enhance its technology infrastructure to better serve first-time borrowers.",
+      "category": "Technology",
+      "page": 3,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "9c41bb36"
+    },
+    {
+      "headline": "Space startup Ethereal Exploration seeks $30 million for expansion",
+      "summary": "Bengaluru-based space startup Ethereal Exploration is in talks to raise up to $30 million in its Series A round. The funds will be used to pump up production facilities for its flagship launch vehicles and further its mission of providing affordable satellite deployment.",
+      "category": "Science",
+      "page": 3,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "e4329082"
+    },
+    {
+      "headline": "PhonePe shifts business mix toward lending to drive IPO narrative",
+      "summary": "Fintech major PhonePe is focusing on higher-margin lending and merchant services as it prepares for an IPO. The company reported a profit of ₹201 crore for the six months ended September 2026, marking a significant turnaround from a loss of ₹1,250 crore the previous year.",
+      "category": "Business",
+      "page": 4,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "0bbd4073"
+    },
+    {
+      "headline": "Fortis Healthcare bets on profit turnaround for Gleneagles hospitals",
+      "summary": "Fortis Healthcare is targeting a profit turnaround for Gleneagles hospitals following its recent acquisition. Fortis aims to improve margins by increasing occupancy rates and optimizing operational costs at the hospital chain, which currently has a presence in major Indian metros.",
+      "category": "Business",
+      "page": 4,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "fd2c7d44"
+    },
+    {
+      "headline": "Earnings growth to drive market returns: Raamdeo Agrawal",
+      "summary": "Raamdeo Agrawal of Motilal Oswal Financial Services stated that future Indian stock market returns will be driven by earnings growth rather than valuation expansion. He advised investors to focus on sectors like capital goods and power that show strong fundamental turnaround signs.",
+      "category": "Business",
+      "page": 5,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 5,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "242b82ca"
+    },
+    {
+      "headline": "ASML warns US export curbs on China will hit chip market",
+      "summary": "Dutch firm ASML Holding NV warned that expanded US-led export controls on advanced chipmaking technology to China will impact the global semiconductor market. The restrictions could lead to international supply chain disruptions and affect ASML's future revenue projections.",
+      "category": "Technology",
+      "page": 5,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 5,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "8dc0c8e7"
+    },
+    {
+      "headline": "Delhi HC rejects Novo Nordisk plea to halt Torrent’s oral semaglutide",
+      "summary": "The Delhi High Court refused to restrain Torrent Pharmaceuticals from manufacturing and selling oral semaglutide for type-2 diabetes. The court ruled against Novo Nordisk’s plea for an interim injunction, though Torrent must maintain detailed sales and production records.",
+      "category": "Law",
+      "page": 6,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "2538a21e"
+    },
+    {
+      "headline": "HDFC Bank in no rush to partner with Apple Pay",
+      "summary": "HDFC Bank is taking a cautious approach to integrating Apple Pay, focusing on its own digital infrastructure and payment ecosystem. Despite rivals like Axis Bank launching the service, HDFC remains focused on its existing credit card leadership and in-house digital solutions.",
+      "category": "Business",
+      "page": 6,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "8b232401"
+    },
+    {
+      "headline": "IPL brand value falls 8% to $680 million amid revenue tests",
+      "summary": "The combined brand value of the Indian Premier League's 10 franchises declined 8% to $680 million in 2026. The dip is attributed to challenges in match-day ticketing, siphoning of advertising budgets by fantasy sports apps, and rising operating costs for the teams.",
+      "category": "Sports",
+      "page": 7,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "40494149"
+    },
+    {
+      "headline": "Pakistani content finds massive digital fan base in India",
+      "summary": "Pakistani dramas and music content are seeing a surge in popularity among Indian audiences via OTT platforms and social media. Despite official restrictions, shows like 'Dar-e-Nijaat' and various music creators have built a digital following, driven primarily by Gen Z viewers.",
+      "category": "Culture",
+      "page": 7,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "27b26438"
+    },
+    {
+      "headline": "Afghanistan launches retaliatory airstrikes on Pakistan over border dispute",
+      "summary": "Afghanistan claimed to have conducted retaliatory airstrikes on Pakistani territory following tensions over mining rights in Balochistan. The strikes targeted locations near the Reko Diq copper-gold mine, marking a major escalation in the conflict between the neighbors.",
+      "category": "World",
+      "page": 8,
+      "importance": 9,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "1b6d8a58"
+    },
+    {
+      "headline": "Boeing struggles to increase 737 MAX production to meet backlog",
+      "summary": "Boeing is facing difficulties ramping up production of its 737 MAX aircraft due to supply chain bottlenecks and quality-control issues. The manufacturer has a backlog of over 4,300 planes and is under pressure to reach a target of 47 aircraft per month by late 2026.",
+      "category": "Business",
+      "page": 8,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "ad958a7e"
+    },
+    {
+      "headline": "Cabinet approves ₹5,451-crore railway project under Sagarmala 2.0",
+      "summary": "The Union cabinet has cleared a 59-km rail project in West Bengal and Jharkhand costing ₹5,451 crore. Part of the Sagarmala 2.0 scheme, the project aims to improve connectivity to religious sites and facilitate the transport of commodities like coal and iron ore.",
+      "category": "Infrastructure",
+      "page": 9,
+      "importance": 9,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "7bc74724"
+    },
+    {
+      "headline": "RBI panel warns of quantum computing threats to financial cybersecurity",
+      "summary": "An RBI expert committee has highlighted cybersecurity risks posed by advances in quantum computing and AI. The panel recommended adopting quantum-resistant cryptographic standards and migration planning to protect digital payment systems and customer data from future threats.",
+      "category": "Technology",
+      "page": 9,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "84e29503"
+    },
+    {
+      "headline": "Carlsberg eyes $2.7 billion valuation for Indian unit IPO",
+      "summary": "Carlsberg is planning an IPO for its Indian business at an estimated valuation of $2.7 billion. The brewer aims to raise approximately ₹3,700 crore, making it one of the largest listings in India's consumer goods sector as the market for premium beer continues to grow.",
+      "category": "Business",
+      "page": 9,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "79a8245d"
+    },
+    {
+      "headline": "OpenAI and Anthropic face competition from efficient Chinese AI models",
+      "summary": "US-based AI leaders OpenAI and Anthropic are facing a growing threat from Chinese companies offering more cost-effective AI models. Newer models from firms like DeepSeek and Moonshot are gaining market share by providing similar capabilities at a fraction of the cost.",
+      "category": "Technology",
+      "page": 9,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "255d838d"
+    },
+    {
+      "headline": "RBI flags serious governance and succession lapses at Bandhan Bank",
+      "summary": "A high-level RBI inspection of Bandhan Bank revealed concerns over 'evergreening' of loans and inadequate succession planning. The central bank issued a 'Letter of Displeasure' to the board, which eventually led to the early resignation of founder Chandra Shekhar Ghosh.",
+      "category": "Business",
+      "page": 10,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 10,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "a4773d2b"
+    },
+    {
+      "headline": "Global health insurance plans offer coverage for overseas treatments",
+      "summary": "New global health insurance products in India now offer coverage for planned medical treatments abroad, including specialized surgeries. Unlike traditional travel insurance, these comprehensive plans cover hospitalization costs in multiple countries, including the US and Canada.",
+      "category": "Health",
+      "page": 11,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 11,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "4c5df5f5"
+    },
+    {
+      "headline": "Fragmented financial tracking remains a challenge for Indian households",
+      "summary": "Despite the digital boom, tracking diverse financial assets like mutual funds, insurance, and bank deposits remains difficult for Indian families. Experts suggest consolidating digital records into a unified balance sheet to better manage long-term wealth and retirement goals.",
+      "category": "Economy",
+      "page": 11,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 11,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "8370bbe9"
+    },
+    {
+      "headline": "Upcoming delimitation exercise may redraw India’s electoral map",
+      "summary": "The proposed delimitation of parliamentary seats based on new census data is set to redraw India’s political map. While some political groups fear the exercise could lead to gerrymandering, the process is intended to ensure proportional representation across different states.",
+      "category": "Politics",
+      "page": 13,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 13,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "f305e973"
+    },
+    {
+      "headline": "Rolex faces challenge in attracting Gen Z watch buyers",
+      "summary": "Luxury watchmaker Rolex is struggling to maintain its appeal among Gen Z consumers, who are increasingly favoring vintage and smaller-sized timepieces. To counter this, Rolex is looking to revive its smaller Lady-Datejust models to reconnect with younger fashion trends.",
+      "category": "Culture",
+      "page": 13,
+      "importance": 4,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 13,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "4e524f1f"
+    },
+    {
+      "headline": "How quizzing evolved into a national pastime in India",
+      "summary": "From college clubs to televised shows, quizzing has become a significant intellectual pastime in India. The activity gained massive popularity in the 1970s and has since evolved into a professional scene with large-scale corporate and school competitions across the country.",
+      "category": "Culture",
+      "page": 14,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 14,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "9496f2b5"
+    },
+    {
+      "headline": "Environmental push to recover floral waste from Indian wedding season",
+      "summary": "India’s massive wedding season generates significant floral waste that often ends up in landfills. New environmental initiatives are seeking to recover this waste and convert it into high-value products such as organic incense sticks, natural colors, and compost.",
+      "category": "Environment",
+      "page": 14,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146251",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 14,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "article_id": "8913ccdf"
+    },
+    {
+      "headline": "Airlines flew 73.3m km extra avoiding West Asia airspace",
+      "summary": "Airlines flew an extra 73.3 million km between March and October to avoid West Asia airspace restricted by the Iran war, according to IATA. The distance equals about 95 round trips to the moon.",
+      "category": "Economy",
+      "page": 1,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "9cf18c8a"
+    },
+    {
+      "headline": "Zohran Mamdani proposes higher taxes on New York billionaires",
+      "summary": "New York mayor Zohran Mamdani proposed higher income taxes on millionaires and a 2% corporate tax hike at an affordability rally in Brooklyn, estimating over $8 billion annually for the city budget.",
+      "category": "World",
+      "page": 2,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "d905a993"
+    },
+    {
+      "headline": "Trump aide emails Fed board demanding lower interest rates",
+      "summary": "A top aide to US President Trump emailed Federal Reserve governors over the weekend arguing that US interest rates are too high and should be lowered to boost annual economic growth.",
+      "category": "Economy",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "fd464ded"
+    },
+    {
+      "headline": "Canadian court highlights need to disclose all visa refusals",
+      "summary": "A recent Canadian federal court decision underscores that temporary resident visa applicants must disclose prior visa refusals from all countries, not just Canada, to avoid misrepresentation bans.",
+      "category": "World",
+      "page": 2,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "cf0cac79"
+    },
+    {
+      "headline": "Australia fines TikTok $240,000 over teen social media ban",
+      "summary": "Australia fined TikTok A$364,000 for failing to produce documents detailing compliance with the country's landmark teen social media ban, marking the first penalty under the law.",
+      "category": "Technology",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "d0813d0f"
+    },
+    {
+      "headline": "Anthropic restricts AI customers from code-breaking research",
+      "summary": "Anthropic announced it will ban customers from using its AI models to create code-breaking techniques, joining efforts to protect cryptographic protocols underpinning the digital world.",
+      "category": "Technology",
+      "page": 2,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "7901fb8c"
+    },
+    {
+      "headline": "China executes former economic official Yang Youlin for $330m graft",
+      "summary": "China executed former municipal economic official Yang Youlin after Supreme People's Court approval for accepting bribes exceeding $330 million, marking a rare use of the death penalty for graft.",
+      "category": "World",
+      "page": 2,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "aaac6519"
+    },
+    {
+      "headline": "System failures disrupt over 100 domestic flights in Japan",
+      "summary": "Amadeus-related reservation system failures caused cancellations and delays for over 100 domestic flights across Japan on Wednesday, affecting thousands of passengers at multiple airports.",
+      "category": "World",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "f43ad74f"
+    },
+    {
+      "headline": "Iran shuts govt offices and schools to conserve fuel amid war",
+      "summary": "Iran declared a one-day government shutdown and authorized provincial governors to keep state offices and schools closed until December 21 to conserve natural gas amid severe energy shortages.",
+      "category": "World",
+      "page": 2,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "ba713592"
+    },
+    {
+      "headline": "Supreme Court judge slams Assam govt over vacant human rights posts",
+      "summary": "Supreme Court judge Ujjal Bhuyan said encounter killings and custodial violence are anti-national acts and criticized Assam's BJP govt for rendering SC inquiry judgments into a paper verdict due to vacancies.",
+      "category": "Law",
+      "page": 3,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "af5a857e"
+    },
+    {
+      "headline": "Karnataka introduces bill mandating registration for large public associations",
+      "summary": "Karnataka introduced a bill requiring mandatory registration and financial disclosures for large public-purpose associations operating in the state with over 100 members and annual receipts exceeding Rs 3 lakh.",
+      "category": "Politics",
+      "page": 3,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "9c25e4d7"
+    },
+    {
+      "headline": "Telangana reports fifth Nipah death as health department steps up surveillance",
+      "summary": "Telangana recorded its fifth Nipah death after a private hospital nurse in Karimnagar succumbed to the virus. Officials placed 398 individuals in home quarantine while districts intensified fever surveillance.",
+      "category": "Health",
+      "page": 3,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "1b992d85"
+    },
+    {
+      "headline": "Jayanagar BJP MLA C K Ramamurthy booked in sexual harassment case",
+      "summary": "The sexual harassment case against Jayanagar BJP MLA C K Ramamurthy was re-registered with additional charges including rape after being transferred to Thilaknagar police station based on the offence location.",
+      "category": "Law",
+      "page": 3,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "59b1a169"
+    },
+    {
+      "headline": "UP govt deploys trainees and instructors to schools amid teacher shortage",
+      "summary": "Following TOI reports that 36 schools in Noida lacked teachers due to Census and SSR duties, the UP govt ordered the deployment of around 500 trainees and NGO instructors across 511 schools.",
+      "category": "Education",
+      "page": 3,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "86781980"
+    },
+    {
+      "headline": "Supreme Court inquires about status of AAP's disqualification plea against 7 MPs",
+      "summary": "The Supreme Court inquired about the status of proceedings before the Rajya Sabha chairman regarding AAP's petition seeking the disqualification of seven MPs under the anti-defection law.",
+      "category": "Law",
+      "page": 3,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "93983fba"
+    },
+    {
+      "headline": "Lyricist Javed Akhtar denied UAE visa over past statements",
+      "summary": "Lyricist Javed Akhtar was reportedly denied a UAE visa allegedly due to past statements on religion and politics, forcing the cancellation of three scheduled cultural events in Dubai.",
+      "category": "Culture",
+      "page": 3,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "0ced2d7f"
+    },
+    {
+      "headline": "Centre informs Supreme Court that no fresh IPS posts earmarked for CAPF deputation",
+      "summary": "The Centre informed the Supreme Court that the new CAPF Act validates existing deputation percentages for IPS officers without earmarking fresh posts following the court's May 2025 judgment.",
+      "category": "Law",
+      "page": 3,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "7f7d929c"
+    },
+    {
+      "headline": "Karnataka mid-year review shows tax growth but sluggish capital expenditure",
+      "summary": "Karnataka's mid-year financial review showed strong tax collection growth of 15.1%, while capital expenditure and non-tax revenue lagged amid rising costs from the five guarantee schemes.",
+      "category": "Economy",
+      "page": 4,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "2d91c50b"
+    },
+    {
+      "headline": "Legislative Council passes unanimous resolution on Belagavi border dispute",
+      "summary": "Karnataka's legislative council unanimously passed a resolution reiterating that the Mahajan Commission report on the Belagavi border dispute is final and condemning the Maharashtra Ekikaran Samiti.",
+      "category": "Politics",
+      "page": 4,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "67d9f8d5"
+    },
+    {
+      "headline": "Karnataka targets 5 lakh jobs under new textile policy",
+      "summary": "Karnataka's New Textile and Apparel Policy 2026-31 aims to attract Rs 20,000 crore in investments and generate five lakh jobs over five years, offering additional subsidies for units outside Bengaluru.",
+      "category": "Business",
+      "page": 4,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "ac26e2d3"
+    },
+    {
+      "headline": "Consumer commission orders skin clinic to refund Rs 37,500 over hair treatment",
+      "summary": "A Bengaluru consumer commission ordered a skin clinic to refund Rs 37,500 and pay litigation costs to a 69-year-old retired bank employee for proceeding with hair growth treatment without recommended tests.",
+      "category": "Law",
+      "page": 5,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 5,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "e7dc33da"
+    },
+    {
+      "headline": "Karnataka High Court upholds land acquisition for ISRO's expansion",
+      "summary": "The Karnataka High Court upheld land acquisition proceedings for ISRO's expansion activities in Bengaluru, noting that the importance of space programmes for national security overrides procedural delays.",
+      "category": "Law",
+      "page": 5,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 5,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "0990ec97"
+    },
+    {
+      "headline": "Karnataka reports 52 POCSO cases involving school teachers over 3 years",
+      "summary": "School education minister Madhu Bangarappa informed the legislative council that 52 POCSO cases involving teachers were registered across Karnataka schools over the past three years.",
+      "category": "Education",
+      "page": 5,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 5,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "59d85cbf"
+    },
+    {
+      "headline": "India accounts for nearly 31% of global deaths from unsafe water in 2023",
+      "summary": "A WHO report revealed India accounted for nearly 31% of global deaths attributable to unsafe drinking water, sanitation, and hygiene in 2023, with an estimated 3.7 lakh fatalities.",
+      "category": "Health",
+      "page": 7,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "9aab1a24"
+    },
+    {
+      "headline": "Kochi descendants digitise 450 tombstones to preserve Jewish heritage",
+      "summary": "Descendants of Kochi Jews created a digital database of around 450 tombstones in Mattancherry's Jewish cemetery, mapping family lineages and preserving a heritage spanning nearly two millennia.",
+      "category": "Culture",
+      "page": 7,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "4c60505b"
+    },
+    {
+      "headline": "PSA report highlights concentration of corporate R&D spending in India",
+      "summary": "A report by the Principal Scientific Adviser's office showed corporate R&D spending in India is heavily concentrated, with Tata Motors accounting for nearly 35% of total reported expenditure.",
+      "category": "Business",
+      "page": 7,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "e00b5967"
+    },
+    {
+      "headline": "Imam and 8 others arrested in Assam over mob attack on govt team",
+      "summary": "Assam police arrested an imam and eight others for masterminding an unprovoked mob attack against a government team visiting Nellie in Morigaon district to discuss a resettlement plan.",
+      "category": "Law",
+      "page": 7,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "5befb84b"
+    },
+    {
+      "headline": "Indian envoy expresses 99% confidence in Canada trade deal during Modi visit",
+      "summary": "India's High Commissioner to Canada Dinesh Patnaik expressed 99% confidence that the Comprehensive Economic Partnership Agreement will be announced during PM Narendra Modi's official visit.",
+      "category": "World",
+      "page": 7,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "8d4eefa5"
+    },
+    {
+      "headline": "Madras High Court rules Allah is owner of every mosque",
+      "summary": "The Madras High Court ruled that Allah is the owner of every mosque and human agents are mere managers, emphasizing that contributors cannot claim ownership of a mosque.",
+      "category": "Law",
+      "page": 8,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "a757788c"
+    },
+    {
+      "headline": "Supreme Court to decide venue for Madurai dargah flag hoisting",
+      "summary": "The Supreme Court directed the ASI to file a report on distances between the Sikandar Badushah Dargah, flagpost, and Deepathoon to decide the location for flag hoisting during the annual Urs festival.",
+      "category": "Law",
+      "page": 8,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "4347034a"
+    },
+    {
+      "headline": "Delhi High Court asks Centre to provide FIR details to Saurav Das",
+      "summary": "The Delhi High Court directed central government counsel to provide details of any FIR lodged against Cockroach Janta Party's Saurav Das, who was stopped at the airport due to a lookout circular.",
+      "category": "Law",
+      "page": 8,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "94c12b5e"
+    },
+    {
+      "headline": "Odisha considers capital punishment for fatal hooch tragedies",
+      "summary": "The Odisha government announced plans to introduce capital punishment for liquor adulteration resulting in death and enforce stricter bail norms for illicit liquor offences under overhauled excise laws.",
+      "category": "Law",
+      "page": 8,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "1513fdec"
+    },
+    {
+      "headline": "Supreme Court slaps Rs 10 lakh fine on petitioner for remarks against judges",
+      "summary": "The Supreme Court slapped a Rs 10 lakh fine on petitioner Mukesh Jain for making unwarranted, intemperate, and scandalous allegations against its judges regarding directions on stray dogs.",
+      "category": "Law",
+      "page": 8,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "0a200489"
+    },
+    {
+      "headline": "Supreme Court upholds disqualification of MP Congress MLA Mukesh Malhotra",
+      "summary": "The Supreme Court upheld a Madhya Pradesh High Court decision declaring Congress MLA Mukesh Malhotra's election void for suppressing criminal convictions in his election affidavit, seating BJP's Ramniwas Rawat.",
+      "category": "Law",
+      "page": 8,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "9518dd24"
+    },
+    {
+      "headline": "RBI expert committee sets 2029 deadline for quantum-safe financial systems",
+      "summary": "An RBI-appointed committee set a 2029 deadline for banks and financial institutions to adopt quantum-resistant security systems to protect digital payments and customer data from quantum threats.",
+      "category": "Technology",
+      "page": 15,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 15,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "69c45777"
+    },
+    {
+      "headline": "HDFC Bank, Times Internet, and Mastercard launch co-branded credit card",
+      "summary": "HDFC Bank, Times Internet, and Mastercard launched the HDFC Bank Pixel Times Credit Card, offering customisable rewards, digital onboarding, and lifestyle benefits across dining and entertainment.",
+      "category": "Business",
+      "page": 15,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 15,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "7f44c3f1"
+    },
+    {
+      "headline": "PhonePe swings to consolidated net profit of Rs 201 crore in H1 FY27",
+      "summary": "Walmart-owned PhonePe posted its first consolidated net profit of Rs 201.2 crore in the first half of 2026-27, driven by higher lending services revenue and lower employee stock option costs.",
+      "category": "Business",
+      "page": 15,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 15,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "275776b1"
+    },
+    {
+      "headline": "Coforge expects revenue growth despite potential headcount decline",
+      "summary": "Mid-cap IT firm Coforge expects robust revenue growth for the December quarter while anticipating a potential net headcount decline, signaling a shift towards AI-enabled delivery models.",
+      "category": "Business",
+      "page": 16,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "5c03ea1e"
+    },
+    {
+      "headline": "Gukesh defeats Sindarov in Game 12 of World Chess Championship",
+      "summary": "Reigning world champion D Gukesh defeated challenger Javokhir Sindarov in Game 12 of the FIDE World Chess Championship in Geneva, narrowing the deficit to 1-3 with two classical games remaining.",
+      "category": "Sports",
+      "page": 17,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "668a38ee"
+    },
+    {
+      "headline": "Bengaluru FC edge Mohun Bagan to go top of ISL table",
+      "summary": "Bengaluru FC defeated Mohun Bagan Super Giant 1-0 via an own goal by Abhishek Singh, climbing to the top of the Indian Super League table with 19 points from seven matches.",
+      "category": "Sports",
+      "page": 18,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146262",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 18,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "article_id": "d3d6dba4"
+    },
+    {
+      "headline": "SC allows Sikkandar Badhusha dargah management to hold uroos festival",
+      "summary": "Supreme Court grants permission for the uroos festival at Thirupparankundram Hill in Tamil Nadu, asking the ASI to provide distances for the festival layout while restricting any structural renovations.",
+      "category": "Law",
+      "page": 1,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "e8dde50a"
+    },
+    {
+      "headline": "Bangladesh seeks new Ganga water treaty with India as 1996 pact nears expiry",
+      "summary": "With the 1996 Ganga Water Treaty expiring in three days, Bangladesh Water Minister Shahiduddin Chowdhury Anee says Dhaka has proposed a new treaty featuring a 1977-style 80% guarantee clause.",
+      "category": "World",
+      "page": 1,
+      "importance": 9,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "a31ba312"
+    },
+    {
+      "headline": "Woman killed as fire erupts in Chhatarpur bakery; sons jump to safety",
+      "summary": "A 56-year-old woman died of burn injuries and her two sons sustained injuries after a major fire broke out in a four-storey building housing a bakery in south Delhi's Chhatarpur early Wednesday.",
+      "category": "India",
+      "page": 2,
+      "importance": 5,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "884d2c39"
+    },
+    {
+      "headline": "Delhi construction workers stage protest demanding compensation amid GRAP curbs",
+      "summary": "Around 100 construction workers protested near Vikas Bhawan demanding unemployment compensation for the duration of the construction ban under GRAP, which has dried up daily wage earnings.",
+      "category": "Politics",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "bbcf14ee"
+    },
+    {
+      "headline": "Delhi court orders preservation of CCTV footage in Special Cell custodial torture case",
+      "summary": "A Delhi court directs the preservation of CCTV footage from two Special Cell offices regarding custodial torture allegations against four accused produced in a cheating case.",
+      "category": "Law",
+      "page": 2,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "851a29e1"
+    },
+    {
+      "headline": "Maharashtra CM Fadnavis says no proposal received on NCP(SP) inclusion",
+      "summary": "Maharashtra Chief Minister Devendra Fadnavis clarifies that neither side has approached each other regarding the inclusion of NCP(SP) in the State government, amid 'Sule for CM' pitches.",
+      "category": "Politics",
+      "page": 4,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "70b00b25"
+    },
+    {
+      "headline": "U.P. BJP leaders request ECI to restrict voter hearings to suspected cases",
+      "summary": "Uttar Pradesh BJP leaders submitted a memorandum to the ECI requesting a modification of the December 3 order, asking for hearings on Form 6 and Form 8 to be limited only to suspected cases.",
+      "category": "Politics",
+      "page": 4,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "daa9a91b"
+    },
+    {
+      "headline": "Tamil Nadu Assembly to meet to discuss Delimitation Bill",
+      "summary": "The Tamil Nadu Assembly will convene to discuss the Delimitation Bill following announcements by Health Minister K.G. Arunraj, highlighting the DMK's stance on proportionate representation.",
+      "category": "Politics",
+      "page": 4,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "5725b4d6"
+    },
+    {
+      "headline": "JJP chief Ajay Chautala apologises for past alliance with BJP in Haryana",
+      "summary": "JJP founder and national president Ajay Chautala publicly apologised for his party's past alliance with the BJP at a foundation day rally, admitting it was a mistake and vowing not to repeat it.",
+      "category": "Politics",
+      "page": 4,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 4,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "f118c0ab"
+    },
+    {
+      "headline": "Six arrested in Guruvayur apartment complex explosion case",
+      "summary": "Thrissur police arrested six individuals linked to Adani Gas and NS Energy following an explosion at the Surya Madhavam apartment complex in Guruvayur that claimed three lives due to safety lapses.",
+      "category": "India",
+      "page": 6,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "a0e77eb4"
+    },
+    {
+      "headline": "12 arrested for mob violence over Assam defence park land meeting",
+      "summary": "Twelve people were arrested in Assam's Morigaon district after a mob attacked police and government officials during a meeting regarding a proposed defence park near Nellie.",
+      "category": "India",
+      "page": 6,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "df529570"
+    },
+    {
+      "headline": "Karnataka moves Bill to repeal 2022 anti-conversion law",
+      "summary": "The Karnataka government tabled the Protection of Right to Freedom of Religion (Repeal) Bill, 2026, in the Legislative Assembly to roll back the anti-conversion law enacted by the previous BJP regime.",
+      "category": "Politics",
+      "page": 6,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "6997eec6"
+    },
+    {
+      "headline": "Madhya Pradesh Congress moves no-confidence motion against Mohan Yadav government",
+      "summary": "The Madhya Pradesh Congress moved a no-confidence motion against the BJP government during the Winter Session, protesting over issues including unemployment, women's safety, and fertilizer shortages.",
+      "category": "Politics",
+      "page": 7,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "22d88b9e"
+    },
+    {
+      "headline": "Odisha mulls death penalty for spurious liquor trade after 38 deaths",
+      "summary": "Following the deaths of 38 people from consuming illicit liquor in Baleshwar, Odisha's government is considering amending excise laws to introduce the death penalty for spurious liquor trade.",
+      "category": "India",
+      "page": 7,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 7,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "133baf98"
+    },
+    {
+      "headline": "Probe finds BJP-appointed BLAs filed fake Form 7s to delete Muslim voters in Delhi",
+      "summary": "An official inquiry in Delhi's Mustafabad found that 859 out of 869 voter deletion applications were false and filed against Muslim electors by BJP-appointed BLAs, prompting calls for police FIRs.",
+      "category": "Politics",
+      "page": 12,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "adbf9ff8"
+    },
+    {
+      "headline": "Supreme Court postpones hearing on SIR electoral rolls plea to January 2027",
+      "summary": "A Supreme Court Bench headed by Chief Justice Surya Kant postponed hearing a batch of petitions challenging the nationwide Special Intensive Revision of electoral rolls until January 2027.",
+      "category": "Law",
+      "page": 12,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "e6b18810"
+    },
+    {
+      "headline": "Jammu & Kashmir NC distances itself from Ladakh MP Mohmad Haneefa",
+      "summary": "The National Conference clarified that Ladakh MP Mohmad Haneefa, who voted in favour of the Delimitation Bill, separated from the party during the 2024 parliamentary election.",
+      "category": "Politics",
+      "page": 13,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 13,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "29d9fbda"
+    },
+    {
+      "headline": "Congress accuses Amit Shah of misquoting Nehru over controversial remark",
+      "summary": "The Congress party accused Union Home Minister Amit Shah of defaming Jawaharlal Nehru by falsely claiming he used the derogatory term 'kathmulla' in Parliament in 1960.",
+      "category": "Politics",
+      "page": 13,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 13,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "1bc3d1f8"
+    },
+    {
+      "headline": "Pakistan rejects Afghan claim of air strikes, says drone neutralised",
+      "summary": "Pakistani authorities rejected Afghanistan's claim of retaliatory air strikes in Balochistan, stating that a drone was successfully neutralised with no damage to life or property.",
+      "category": "World",
+      "page": 16,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "43e7269a"
+    },
+    {
+      "headline": "Indian national among 13 injured in Houthi attack on Riyadh skyscraper",
+      "summary": "An Indian national was among 13 people injured after the Kingdom Tower in Riyadh was damaged in a projectile attack launched by Houthi militia in Yemen.",
+      "category": "World",
+      "page": 16,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "27e04445"
+    },
+    {
+      "headline": "Hezbollah supporters block roads in Lebanon in show of force",
+      "summary": "Hezbollah supporters blocked major roads in and around Beirut for hours on Wednesday before security forces reopened them, escalating tensions over government efforts to disarm the group.",
+      "category": "World",
+      "page": 16,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "826f9f6a"
+    },
+    {
+      "headline": "Slavia Prague ends Bayern Munich's 40-game home unbeaten streak",
+      "summary": "Czech champion Slavia Prague handed Bayern Munich a stunning 5-3 defeat in the Champions League, ending Bayern's 40-match home unbeaten run in the competition.",
+      "category": "Sports",
+      "page": 18,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 18,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "ca735aa7"
+    },
+    {
+      "headline": "AIFF presidential elections set for Chaubey-Patel showdown",
+      "summary": "Incumbent AIFF president Kalyan Chaubey filed nominations for both president and vice-president posts, setting up a potential contest against Praful Patel in the upcoming elections.",
+      "category": "Sports",
+      "page": 18,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146211",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 18,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "article_id": "4d50abf2"
+    },
+    {
+      "headline": "Financial sector unprepared for quantum threats, RBI warns",
+      "summary": "An RBI expert committee found that only 33% of 80 financial institutions surveyed maintain cryptographic inventories. The central bank devised the 'SETU' cybersecurity framework to transition the sector to quantum-secure protocols.",
+      "category": "Economy",
+      "page": 1,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "b0059464"
+    },
+    {
+      "headline": "Nineteen power utilities across 12 States gear up for IPOs",
+      "summary": "Nineteen power utilities are planning public issues to raise funds and address financial stress, which includes cumulative losses of ₹7 lakh crore and borrowings exceeding ₹7.2 lakh crore.",
+      "category": "Business",
+      "page": 1,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "fab47122"
+    },
+    {
+      "headline": "Cement prices under pressure from slowing realty and infra activity",
+      "summary": "Pan-India average cement prices fell ₹5 to ₹382 per bag in December due to slowing real estate and infrastructure activity, labor shortages, and unseasonal weather disruptions.",
+      "category": "Business",
+      "page": 1,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "a0dd7876"
+    },
+    {
+      "headline": "Hyundai Motor breaks ground on ₹6,400-cr R&D centre in Telangana",
+      "summary": "Hyundai Motor Group broke ground on its 678-acre R&D centre in Zaheerabad, Telangana, investing ₹6,400 crore as part of its $15.5 billion strategy for India from 2026 through 2032.",
+      "category": "Business",
+      "page": 8,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "cec3ee8e"
+    },
+    {
+      "headline": "ITC aims to double down on innovation in frozen foods",
+      "summary": "FMCG major ITC reported that its frozen foods retail business doubled in two years, driven by quick commerce expansion, direct distribution, and increased category adoption.",
+      "category": "Business",
+      "page": 8,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "b4691dd9"
+    },
+    {
+      "headline": "PhonePe turns profitable in H1 FY27 as IPO process resumes",
+      "summary": "PhonePe reported a consolidated net profit of ₹201.2 crore for H1 FY27, compared to a loss of ₹1,249.7 crore previously, while restarting its initial public offering process.",
+      "category": "Economy",
+      "page": 8,
+      "importance": 8,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "0215bd0a"
+    },
+    {
+      "headline": "Page Industries eyes women's innerwear for growth",
+      "summary": "Page Industries targets mid-single-digit contributions from women's innerwear to inch closer to men's innerwear sales in 7-8 years, aiming for sustainable double-digit volume growth.",
+      "category": "Business",
+      "page": 8,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "850f0da9"
+    },
+    {
+      "headline": "AICPDF raises concerns over quick-commerce business models",
+      "summary": "The All India Consumer Products Distributors Federation demanded regulatory scrutiny of quick-commerce platforms, citing unsustainable cash burn and distress among traditional retailers.",
+      "category": "Business",
+      "page": 8,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "e4746fda"
+    },
+    {
+      "headline": "NCLAT sets aside order rejecting GAIL's claim against Videocon",
+      "summary": "The NCLAT set aside an NCLT order that rejected GAIL's ₹390.60 crore claim against Videocon Industries, directing the resolution professional to process it in compliance with the Supreme Court.",
+      "category": "Law",
+      "page": 9,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "6a89f730"
+    },
+    {
+      "headline": "SpintronicsAI secures order for 1.2 million chiplets from global customer",
+      "summary": "Hyderabad-based SpintronicsAI secured an order for 1.2 million gallium nitride-based HEMT chiplets from a global client, with commercial production slated for April 2027.",
+      "category": "Technology",
+      "page": 11,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 11,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "96e727d3"
+    },
+    {
+      "headline": "India needs 3,480 new aircraft by 2045, says Airbus President",
+      "summary": "Airbus projected that India will need 3,480 new aircraft by 2045, with domestic and international passenger traffic expected to grow at 8.2% annually.",
+      "category": "Business",
+      "page": 12,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "3cdf6da7"
+    },
+    {
+      "headline": "OPPI chief calls for fixing drug price anomalies via trade margin rationalization",
+      "summary": "OPPI Director General Anil Matai urged the correction of high-priced drug anomalies through trade margin rationalization to balance patient affordability and industry innovation.",
+      "category": "Health",
+      "page": 12,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "5cb7a906"
+    },
+    {
+      "headline": "Retailers seek policy protection from quick-commerce threat",
+      "summary": "The Federation of Retailers Association of India sought government intervention against quick-commerce expansion, warning of job losses for 40-50 lakh family workers across micro-retail outlets.",
+      "category": "Business",
+      "page": 16,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "bd0b674a"
+    },
+    {
+      "headline": "Tamil Nadu needs 17% annual GSDP growth for $1.5 trillion economy",
+      "summary": "A government report stated that Tamil Nadu must sustain an annual nominal GSDP growth of nearly 17% over the next nine years to achieve its ambition of becoming a $1.5 trillion economy by 2036.",
+      "category": "Economy",
+      "page": 16,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "ca5bcdeb"
+    },
+    {
+      "headline": "Cabinet approves coastal shipping cooperation pact with Myanmar",
+      "summary": "The Union Cabinet approved the signing of an agreement on coastal shipping between India and Myanmar to enhance regional maritime connectivity, bilateral trade, and cargo movement.",
+      "category": "Economy",
+      "page": 16,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "0dbddb07"
+    },
+    {
+      "headline": "Ministry of Defence inks ₹650-cr deal with HAL for Dornier upgrades",
+      "summary": "The Ministry of Defence signed a ₹650-crore contract with HAL to upgrade electro-optical infrared systems on 32 Coast Guard Dornier aircraft under the Buy (Indian) category.",
+      "category": "Business",
+      "page": 16,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "eac68883"
+    },
+    {
+      "headline": "French firm MONIN pours ₹400 crore into Telangana plant",
+      "summary": "French flavour house MONIN inaugurated a 40-acre manufacturing and R&D facility in Sangareddy, Telangana, built with an investment of over ₹400 crore to cater to domestic and export demand.",
+      "category": "Business",
+      "page": 18,
+      "importance": 7,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 18,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "f7bf5be2"
+    },
+    {
+      "headline": "Tour operators demand fixed timelines for air ticket refunds",
+      "summary": "The Indian Association of Tour Operators urged the Civil Aviation Ministry to mandate time-bound ticket refunds and financial securities for travel agents following airlines' sudden disruptions.",
+      "category": "Business",
+      "page": 18,
+      "importance": 6,
+      "telegram_url": "https://t.me/c/1877410077/146239",
+      "sources": [
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 18,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "article_id": "611a95bd"
+    },
+    {
+      "headline": "Deputy NSA Pavan Kapoor to become next Foreign Secretary",
+      "summary": "Senior diplomat Pavan Kapoor has been appointed as India's next Foreign Secretary, succeeding Vikram Misri. Kapoor, a 1990-batch IFS officer, currently serves as the deputy national security adviser. He has previously served as India's ambassador to Russia, the UAE, and Israel. He will take charge on December 31, 2026, and is expected to serve a fixed tenure of two years.",
+      "category": "Politics",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 8,
+      "article_id": "d0afeadf"
+    },
+    {
+      "headline": "Lakshya Sen defeats World No. 1 Vitidsarn in Hangzhou",
+      "summary": "Indian shuttler Lakshya Sen secured a dominant victory over World No. 1 Kunlavut Vitidsarn in the BWF World Tour Finals opening match. Sen won 21-10, 21-12 in 35 minutes, marking his first win over the Thai world champion since 2022. While Sen started strong in his group, compatriot PV Sindhu lost her opening match to China’s Chen Yufei in three hard-fought games.",
+      "category": "Sports",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 8,
+      "article_id": "7bd2c308"
+    },
+    {
+      "headline": "MCD proposes ₹19,020 crore budget for 2027-28 fiscal",
+      "summary": "The Municipal Corporation of Delhi proposed a ₹19,020 crore budget for the 2027-28 financial year with no new taxes. Priority was given to sanitation, receiving ₹4,514 crore, and plans were announced to sterilize 100,000 stray dogs. The budget also allocates ₹3,242 crore for education and ₹1,704 crore for public works, while aiming to clear landfill sites by May 2028.",
+      "category": "Infrastructure",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 7,
+      "article_id": "3c693753"
+    },
+    {
+      "headline": "Houthi strike hits landmark tower in Saudi capital Riyadh",
+      "summary": "Yemen's Houthi rebels launched a missile strike on Riyadh, hitting a 99-story landmark skyscraper and wounding 13 people. The attack caused significant structural damage to the tower, which houses a luxury hotel and high-profile offices. Saudi authorities confirmed the interception of other missiles and warned of the environmental and security impact on the region's stability.",
+      "category": "World",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 8,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "importance": 9,
+      "article_id": "fad72d6f"
+    },
+    {
+      "headline": "Air India receives its first Airbus A350-1000 aircraft",
+      "summary": "Air India took delivery of its first Airbus A350-1000, registered as VT-JRP, arriving at Delhi's IGI Airport. This is the first of 20 such aircraft ordered as part of the airline's fleet expansion. The A350-1000 will undergo regulatory inspections and operational preparation before being deployed for commercial flights, significantly boosting the airline's long-haul capacity.",
+      "category": "Business",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 19,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        }
+      ],
+      "importance": 6,
+      "article_id": "c1f138f0"
+    },
+    {
+      "headline": "Tata Sons plans to list within six months of approval",
+      "summary": "Tata Sons is preparing to list its shares within six months of receiving the necessary regulatory approvals. This move follows a central bank directive that classified the company as an upper-layer non-banking financial company, requiring it to list. Tata Trusts, which holds a 66% stake, is reportedly supportive of the plan, which could value the conglomerate at billions of dollars.",
+      "category": "Business",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 19,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 15,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "importance": 8,
+      "article_id": "8b0e75a6"
+    },
+    {
+      "headline": "Claude AI helps discover potential dwarf planet beyond Pluto",
+      "summary": "An AI model named Claude, developed by Anthropic, helped an astronomy student at the University of Toronto discover a potential dwarf planet in the Kuiper Belt. The object, estimated to be 900 kilometers wide, was found by scanning data from NASA's TESS telescope. If confirmed, the planet would be about a third the size of Pluto and is located twice as far from the Sun as Neptune.",
+      "category": "Science",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "importance": 7,
+      "article_id": "9527f806"
+    },
+    {
+      "headline": "India dismisses South Africa for 276 on Day 1",
+      "summary": "In the one-off women's Test in Chennai, the Indian bowling attack, led by Sayali Satghare and Sneh Rana, dismissed South Africa for 276 on the first day. Satghare took 4/52 while Rana claimed 2/46. South Africa's Suné Luus top-scored with 81, supported by Nadine de Klerk's 41. India started their first innings strongly, reaching 11/0 at stumps before play concluded.",
+      "category": "Sports",
+      "sources": [
+        {
+          "newspaper": "Hindustan Times",
+          "pdf_filename": "HT Delhi 10-12-2026.pdf",
+          "page": 22,
+          "telegram_url": "https://t.me/c/1877410077/146285"
+        },
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "importance": 7,
+      "article_id": "774ec708"
+    },
+    {
+      "headline": "ADB raises India’s FY27 GDP growth forecast to 7.1%",
+      "summary": "The Asian Development Bank increased India’s GDP growth projection for FY27 from 7% to 7.1%. The upgrade is attributed to strong domestic demand, rising rural consumption, and robust manufacturing activity, despite global headwinds and ongoing geopolitical tensions in the Middle East.",
+      "category": "Economy",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "importance": 8,
+      "article_id": "0667baf3"
+    },
+    {
+      "headline": "India lifts curbs on Chinese tankers for Gulf oil imports",
+      "summary": "India has temporarily allowed state-run refineries to hire tankers flagged from China or Hong Kong to carry oil and gas imports from the Gulf. The move follows a period of restrictions since 2020 and aims to ease logistics pressure amid shifting global shipping dynamics.",
+      "category": "Economy",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "importance": 7,
+      "article_id": "34a2a97b"
+    },
+    {
+      "headline": "No market barriers for foreign satellite communication firms: Trai chief",
+      "summary": "Trai chairman Anil Kumar Lahoti stated that Indian regulations are geared toward a level playing field for foreign satcom players. Speaking at a digital summit, he emphasized that no entry barriers exist for international companies looking to enter India's growing space sector.",
+      "category": "Technology",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "importance": 7,
+      "article_id": "61e2a54a"
+    },
+    {
+      "headline": "Blackstone to sell 9% stake in Mphasis for $450 million",
+      "summary": "Blackstone affiliate BCP Topco IX is set to sell a 9% stake in IT firm Mphasis through an offer for sale. The floor price is ₹2,320 per share, representing a 5.3% discount. Blackstone will remain the largest shareholder with a 30.53% stake following the transaction.",
+      "category": "Business",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 15,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        }
+      ],
+      "importance": 7,
+      "article_id": "20077af6"
+    },
+    {
+      "headline": "SAT grants partial relief to Jane Street in Sebi data dispute",
+      "summary": "The Securities Appellate Tribunal directed Sebi to provide Jane Street with partial access to trade data used in an investigation into alleged market manipulation. Jane Street had appealed for access to the data to defend against claims related to offshore short positions.",
+      "category": "Law",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 6,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "importance": 7,
+      "article_id": "3b003102"
+    },
+    {
+      "headline": "Government to sell 7% stake in SAIL through offer for sale",
+      "summary": "The Indian government plans to divest up to a 7% stake in Steel Authority of India Ltd (SAIL) via an offer for sale. The base offer is for 3.5%, with an option to sell an equal amount in case of oversubscription, targeting a floor price of ₹148 per share.",
+      "category": "Economy",
+      "sources": [
+        {
+          "newspaper": "Mint",
+          "pdf_filename": "Mint_LiveMint BENGALURU_20261210.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146251"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 15,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 7,
+      "article_id": "b204d75d"
+    },
+    {
+      "headline": "Eisenkot strikes deal with UTJ ahead of Israel confidence vote",
+      "summary": "Israeli opposition leader Gadi Eisenkot secured a coalition deal with ultra-Orthodox party UTJ, bringing his bloc to 54 seats as he aims to oust PM Benjamin Netanyahu in Thursday's confidence vote.",
+      "category": "World",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 2,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 16,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 8,
+      "article_id": "650522d1"
+    },
+    {
+      "headline": "Cabinet approves private investment in monument visitor infrastructure",
+      "summary": "The Union Cabinet approved a policy allowing private investment to develop visitor infrastructure at centrally protected monuments, aiming to mobilise Rs 10,000 crore and expand ticketed sites to 500.",
+      "category": "Economy",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 14,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 7,
+      "article_id": "0a345268"
+    },
+    {
+      "headline": "Banks raise fixed deposit rates following RBI repo rate hike",
+      "summary": "Several public and private sector banks raised fixed deposit rates after the RBI's 50-basis-point repo rate hike to 6%, while India's largest lenders are yet to revise their retail rate cards.",
+      "category": "Economy",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "importance": 7,
+      "article_id": "b687386f"
+    },
+    {
+      "headline": "Three more states ratify 132nd Constitutional Amendment Bill on delimitation",
+      "summary": "Arunachal Pradesh, Meghalaya, and Mizoram ratified the Constitution 132nd Amendment Bill on women's reservation, taking the total number of supporting states to nine as Chhattisgarh continued debate.",
+      "category": "Politics",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 3,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 13,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 7,
+      "article_id": "9cec245a"
+    },
+    {
+      "headline": "Jack Clayton scores unbeaten century on Test debut for Australia against NZ",
+      "summary": "Jack Clayton scored an unbeaten 109 on debut to guide Australia to 294-6 at stumps on Day 1 of the first Test against New Zealand in Perth, amid warm temperatures and crowd boos for captain Pat Cummins.",
+      "category": "Sports",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 7,
+      "article_id": "42546880"
+    },
+    {
+      "headline": "Rohit Rajpal steps down as non-playing India Davis Cup captain",
+      "summary": "Rohit Rajpal resigned as India's non-playing Davis Cup captain ahead of his contract expiry on December 31, with former doubles star Rohan Bopanna named as his successor for the upcoming Canada tie.",
+      "category": "Sports",
+      "sources": [
+        {
+          "newspaper": "Times of India",
+          "pdf_filename": "TOI Bangalore 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146262"
+        },
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 17,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        }
+      ],
+      "importance": 6,
+      "article_id": "922e3ee0"
+    },
+    {
+      "headline": "Sagarmala 2.0 scheme approved with ₹8,872 cr. outlay for 10 years",
+      "summary": "The Union Cabinet approved Sagarmala 2.0 with an outlay of ₹8,872.85 crore for 10 years to accelerate port-led development, expand maritime infrastructure, and add 160 mtpa of port capacity.",
+      "category": "Economy",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 10,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        },
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 1,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "importance": 8,
+      "article_id": "39a62aca"
+    },
+    {
+      "headline": "JPC on FCRA Bill to seek extension amid opposition flag of hurried consultations",
+      "summary": "The Joint Parliamentary Committee examining the FCRA Amendment Bill will seek an extension of its tenure, as opposition members and legal experts flag harsh provisions and automatic vesting concerns.",
+      "category": "Politics",
+      "sources": [
+        {
+          "newspaper": "The Hindu",
+          "pdf_filename": "TH Delhi 10-12-2026.pdf",
+          "page": 12,
+          "telegram_url": "https://t.me/c/1877410077/146211"
+        },
+        {
+          "newspaper": "Business Line",
+          "pdf_filename": "BL Bangalore 10-12-2026.pdf",
+          "page": 9,
+          "telegram_url": "https://t.me/c/1877410077/146239"
+        }
+      ],
+      "importance": 7,
+      "article_id": "f46a074e"
+    }
+  ],
   "newspapers": [
     "Hindustan Times",
-    "Business Standard",
-    "Times of India",
-    "Mint",
     "Financial Express",
-    "Economic Times",
+    "Times of India",
+    "Business Standard",
+    "Mint",
     "Business Line",
-    "Indian Express",
-    "The Hindu"
+    "The Hindu",
+    "Indian Express"
   ],
-  "is_complete": true
+  "is_complete": false
 }
