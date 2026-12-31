@@ -1,56 +1,55 @@
 """
-generate_site.py — Dual-screen daily brief: browsable Index + swipe Reader.
+generate_site.py: Dual-screen daily brief: browsable Index + swipe Reader.
 
 Index (default landing screen): a scrollable, category-grouped list of every
-article — headline, snippet, source, page — with a category chip bar for
+article (headline, snippet, source, page) with a category chip bar for
 quick jumps. Tapping a row opens the Reader at that article.
 
-Reader (unchanged interaction model): the original full-screen, TikTok-style
-swipe deck — swipe up for the next article in a category, swipe sideways to
+Reader: the full-screen, TikTok-style swipe deck. Swipe up for the next article in a category, swipe sideways to
 change category. Reached by tapping an Index row, the "Start reading" button,
 or a `#article-<id>` deep link (used by push notifications), and closed via
 a back button that returns to the Index.
 
 Notification schedule:
-  Batch 1 — Fired here, immediately after index.html is written
-  Batch 2 — 1:30 PM IST  (via cron → notify_scheduler.py)
-  Batch 3 — 4:30 PM IST  (via cron → notify_scheduler.py)
-  Batch 4 — 7:30 PM IST  (via cron → notify_scheduler.py)
+  Batch 1: Fired here, immediately after index.html is written
+  Batch 2: 1:30 PM IST  (via cron → notify_scheduler.py)
+  Batch 3: 4:30 PM IST  (via cron → notify_scheduler.py)
+  Batch 4: 7:30 PM IST  (via cron → notify_scheduler.py)
 """
 import json
 import hashlib
+import html as html_lib
 import subprocess
 import sys
 from pathlib import Path
 
 CATEGORY_META = {
-    "Politics":       {"color": "#e8334a", "icon": "🏛️"},
-    "Economy":        {"color": "#f5a623", "icon": "📊"},
-    "Business":       {"color": "#f0c040", "icon": "💼"},
-    "India":          {"color": "#ff7043", "icon": "🇮🇳"},
-    "World":          {"color": "#5c9eff", "icon": "🌍"},
-    "Sports":         {"color": "#36c46f", "icon": "🏆"},
-    "Science":        {"color": "#a78bfa", "icon": "🔬"},
-    "Technology":     {"color": "#38bdf8", "icon": "💻"},
-    "Health":         {"color": "#34d399", "icon": "🏥"},
-    "Law":            {"color": "#fb923c", "icon": "⚖️"},
-    "Environment":    {"color": "#4ade80", "icon": "🌿"},
-    "Education":      {"color": "#e879f9", "icon": "📚"},
-    "Culture":        {"color": "#f472b6", "icon": "🎭"},
-    "Infrastructure": {"color": "#94a3b8", "icon": "🏗️"},
+    "Politics":       {"color": "#c8102e", "icon": "🏛️"},
+    "Economy":        {"color": "#b45309", "icon": "📊"},
+    "Business":       {"color": "#8a6100", "icon": "💼"},
+    "India":          {"color": "#d9480f", "icon": "🇮🇳"},
+    "World":          {"color": "#1d4ed8", "icon": "🌍"},
+    "Sports":         {"color": "#15803d", "icon": "🏆"},
+    "Science":        {"color": "#6d28d9", "icon": "🔬"},
+    "Technology":     {"color": "#0369a1", "icon": "💻"},
+    "Health":         {"color": "#0f766e", "icon": "🏥"},
+    "Law":            {"color": "#9a3412", "icon": "⚖️"},
+    "Environment":    {"color": "#3f6212", "icon": "🌿"},
+    "Education":      {"color": "#a21caf", "icon": "📚"},
+    "Culture":        {"color": "#be185d", "icon": "🎭"},
+    "Infrastructure": {"color": "#475569", "icon": "🏗️"},
 }
-DEFAULT_META = {"color": "#636e72", "icon": "📰"}
+DEFAULT_META = {"color": "#374151", "icon": "📰"}
 
 FAVICON_SVG = (
     "data:image/svg+xml,"
     "%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E"
-    "%3Crect width='32' height='32' rx='6' fill='%230c0b0b'/%3E"
-    "%3Crect x='4' y='5' width='24' height='22' rx='2' fill='none' stroke='%23c9a66b' stroke-width='1.5'/%3E"
-    "%3Crect x='7' y='8' width='18' height='3' rx='1' fill='%23c9a66b'/%3E"
-    "%3Crect x='7' y='13' width='10' height='1.5' rx='0.75' fill='%23888'/%3E"
-    "%3Crect x='7' y='16' width='10' height='1.5' rx='0.75' fill='%23888'/%3E"
-    "%3Crect x='7' y='19' width='7' height='1.5' rx='0.75' fill='%23888'/%3E"
-    "%3Crect x='19' y='13' width='6' height='8' rx='1' fill='%23c9a66b' opacity='0.4'/%3E"
+    "%3Crect width='32' height='32' rx='6' fill='%23c8102e'/%3E"
+    "%3Crect x='6' y='7' width='20' height='4' rx='1' fill='%23ffffff'/%3E"
+    "%3Crect x='6' y='14' width='9' height='11' rx='1' fill='%23ffd166'/%3E"
+    "%3Crect x='17' y='14' width='9' height='2' fill='%23ffffff'/%3E"
+    "%3Crect x='17' y='18' width='9' height='2' fill='%23ffffff'/%3E"
+    "%3Crect x='17' y='22' width='6' height='2' fill='%23ffffff'/%3E"
     "%3C/svg%3E"
 )
 
@@ -76,7 +75,7 @@ def _trigger_batch_1():
     import os
     ntfy_topic = os.environ.get("NTFY_TOPIC", "").strip()
     if not ntfy_topic:
-        print("ℹ️  NTFY_TOPIC not set — skipping Batch 1 notifications")
+        print("ℹ️  NTFY_TOPIC not set, skipping Batch 1 notifications")
         return
 
     print("📲 Triggering Batch 1 notifications (immediate)…")
@@ -93,13 +92,13 @@ def _trigger_batch_1():
 
 
 # ──────────────────────────────────────────────────────────────────────────
-# Page template. Plain string (NOT an f-string) — every brace below is
+# Page template. Plain string (NOT an f-string), so every brace below is
 # literal CSS/JS, nothing needs doubling. Placeholders are %%TOKEN%% markers
 # substituted via .replace() in generate_html(), in a deliberate order: safe
 # server-controlled values first (DATE_STR, FAVICON), JSON blobs last, with
 # DIGEST_JSON absolutely last since article text (Gemini-generated headlines
 # and summaries) is the only content that could ever coincidentally contain
-# a literal "%%...%%"-shaped substring — putting it last means there is no
+# a literal "%%...%%"-shaped substring. Putting it last means there is no
 # later .replace() call left that could mistake such text for a placeholder.
 # ──────────────────────────────────────────────────────────────────────────
 PAGE_TEMPLATE = '''<!DOCTYPE html>
@@ -107,167 +106,128 @@ PAGE_TEMPLATE = '''<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<meta name="theme-color" content="#0c0c0c">
-<title>Daily Brief — %%DATE_STR%%</title>
+<meta name="theme-color" content="#c8102e">
+<title>Daily Brief | %%DATE_STR%%</title>
 <link rel="icon" type="image/svg+xml" href="%%FAVICON%%">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-html, body {
-  width: 100%; height: 100%;
-  overflow: hidden;
-  font-family: 'Inter', -apple-system, sans-serif;
-  background: #0c0c0c; color: #fff;
+:root {
+  --paper: #fffdf8; --ink: #17130f; --muted: #5f574e; --rule: #e7dfd2;
+  --serif: 'Playfair Display', Georgia, serif;
+  --body: 'Source Serif 4', Georgia, serif;
 }
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { width: 100%; height: 100%; overflow: hidden; font-family: 'Inter', -apple-system, sans-serif; background: var(--paper); color: var(--ink); }
 button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
 a { color: inherit; }
 
-/* ── Screens ─────────────────────────────────────────────────────────── */
-.screen { position: fixed; inset: 0; opacity: 0; pointer-events: none; transition: opacity 0.18s ease; }
-.screen.active { opacity: 1; pointer-events: auto; }
+/* ── Screens ── */
+.screen { position: fixed; inset: 0; opacity: 0; visibility: hidden; pointer-events: none; transition: opacity 0.18s ease, visibility 0.18s; background: var(--paper); }
+.screen.active { opacity: 1; visibility: visible; pointer-events: auto; }
 
-/* ── Index screen ────────────────────────────────────────────────────── */
-#indexScreen { display: flex; flex-direction: column; background: #0c0c0c; }
+/* ── Index screen ── */
+#indexScreen { display: flex; flex-direction: column; }
+.masthead { flex-shrink: 0; width: 100%; padding: 18px 20px 14px; }
+.masthead-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding-bottom: 10px; border-bottom: 4px double var(--ink); }
+.masthead-kicker { font-family: var(--serif); font-size: 36px; font-weight: 900; line-height: 1; letter-spacing: -0.02em; color: #c8102e; }
+.masthead-date { font-family: var(--body); font-size: 15px; font-weight: 600; margin-top: 6px; }
+.masthead-meta { margin-top: 8px; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.start-btn { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; white-space: nowrap; background: var(--ink); color: #fff; font-weight: 700; font-size: 12.5px; padding: 11px 15px; border-radius: 3px; }
 
-.masthead { flex-shrink: 0; padding: 22px 20px 14px; }
-.masthead-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
-.masthead-kicker { font-size: 10.5px; font-weight: 800; letter-spacing: 0.16em; color: #c9a66b; text-transform: uppercase; margin-bottom: 5px; }
-.masthead-date { font-size: 25px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
-.masthead-meta { margin-top: 9px; font-size: 12.5px; font-weight: 500; color: #666; }
-.start-btn {
-  display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; white-space: nowrap;
-  background: #c9a66b; color: #14110a; font-weight: 700; font-size: 12.5px;
-  padding: 10px 14px; border-radius: 100px; letter-spacing: 0.005em;
-}
-
-.chip-nav {
-  flex-shrink: 0; display: flex; gap: 8px; padding: 12px 20px;
-  overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid #1a1a1a;
-}
+.chip-nav { flex-shrink: 0; width: 100%; display: flex; gap: 8px; padding: 4px 20px 12px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--rule); }
 .chip-nav::-webkit-scrollbar { display: none; }
-.chip {
-  display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; white-space: nowrap;
-  background: #141414; border: 1px solid #232323; border-radius: 100px;
-  padding: 7px 13px 7px 11px; font-size: 12.5px; font-weight: 600; color: #999;
-  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
-}
-.chip-count { color: #555; font-weight: 500; }
-.chip.active { color: #fff; border-color: var(--cc); background: color-mix(in srgb, var(--cc) 18%, #141414); }
-.chip.active .chip-count { color: color-mix(in srgb, var(--cc) 65%, #fff); }
+.chip { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; white-space: nowrap; background: #fff; border: 1.5px solid var(--cc); border-radius: 3px; padding: 7px 12px; font-size: 12.5px; font-weight: 700; color: var(--cc); }
+.chip-count { opacity: 0.75; font-weight: 500; }
+.chip.active { background: var(--cc); color: #fff; }
 
-.index-list { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding-bottom: 32px; }
-.cat-section { display: flex; flex-direction: column; }
+.index-list { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; padding-bottom: 36px; }
+.cat-section { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 24px; align-content: start; padding: 0 20px; }
+.section-head { grid-column: 1 / -1; display: flex; align-items: center; gap: 9px; margin-top: 30px; border-bottom: 3px solid var(--cc); }
+.sh-icon { font-size: 16px; }
+.sh-name { background: var(--cc); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; padding: 7px 12px; }
+.sh-count { margin-left: auto; font-family: var(--serif); font-size: 20px; font-weight: 800; color: var(--cc); }
 
-.section-head { display: flex; align-items: center; gap: 8px; padding: 20px 20px 8px; }
-.sh-icon { font-size: 14px; }
-.sh-name { font-size: 12.5px; font-weight: 800; letter-spacing: 0.07em; text-transform: uppercase; color: var(--cc); }
-.sh-count { margin-left: auto; font-size: 11.5px; font-weight: 600; color: #444; }
+.row { display: flex; flex-direction: column; justify-content: flex-start; width: 100%; text-align: left; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.row:active { opacity: 0.7; }
+.row-top { display: flex; align-items: center; gap: 6px; }
+.row-flame { font-size: 12px; }
+.row-source { font-size: 10.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cc); }
+.row-more { opacity: 0.75; }
+.row-headline { font-family: var(--serif); font-size: 19px; font-weight: 800; line-height: 1.25; }
+.row-summary { font-family: var(--body); font-size: 14.5px; line-height: 1.5; color: var(--muted); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 
-.row {
-  display: flex; flex-direction: column; width: 100%; text-align: left; gap: 5px;
-  padding: 13px 20px; border-bottom: 1px solid #131313; position: relative;
-}
-.row::before { content: ''; position: absolute; left: 0; top: 10px; bottom: 10px; width: 3px; border-radius: 2px; background: var(--cc); opacity: 0.6; }
-.row:active { background: #111; }
-.row-top { display: flex; align-items: center; gap: 6px; min-height: 14px; }
-.row-flame { font-size: 11px; line-height: 1; }
-.row-source { margin-left: auto; font-size: 11.5px; font-weight: 600; color: #5e5e5e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 70%; }
-.row-more { color: #444; font-weight: 500; }
-.row-headline { font-size: 15px; font-weight: 700; line-height: 1.32; color: #eee; letter-spacing: -0.01em; }
-.row-summary { font-size: 12.5px; line-height: 1.5; color: #666; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+/* First story of each section: a solid colour block */
+.row.feature { grid-column: 1 / -1; background: var(--cc); color: #fff; border: none; padding: 20px 18px; margin: 12px 0 2px; }
+.feature .row-source, .feature .row-summary { color: #fff; }
+.feature .row-headline { font-size: 24px; line-height: 1.18; }
+.row.lead { padding: 30px 22px; box-shadow: 8px 8px 0 #ffd166; margin-bottom: 14px; width: calc(100% - 8px); }
+.lead .row-headline { font-size: clamp(30px, 7vw, 44px); font-weight: 900; line-height: 1.08; }
+.lead .row-summary { font-size: 16px; -webkit-line-clamp: 3; }
 
-.empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: 6px; padding: 40px 24px; text-align: center; }
-.empty-state-icon { font-size: 34px; opacity: 0.55; margin-bottom: 6px; }
-.empty-state-title { font-size: 14.5px; font-weight: 700; color: #888; }
-.empty-state-sub { font-size: 12px; color: #454545; }
+.empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: 8px; padding: 40px 24px; text-align: center; }
+.empty-state-icon { font-size: 40px; }
+.empty-state-title { font-family: var(--serif); font-size: 22px; font-weight: 800; }
+.empty-state-sub { font-size: 13px; color: var(--muted); }
 
-/* ── Reader screen (swipe cards) — unchanged from the original design ──── */
+/* ── Reader screen ── */
 .outer { position: fixed; inset: 0; overflow: hidden; touch-action: none; }
 .h-track { display: flex; height: 100%; will-change: transform; }
-.cat-panel { flex-shrink:0; width:100vw; height:100%; display:flex; flex-direction:column; overflow:hidden; }
-.progress-row { flex-shrink:0; display:flex; gap:4px; padding:14px 16px 10px; background:#0c0c0c; position:relative; z-index:5; overflow:visible; }
-.progress-row::after { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:80%; height:120px; background:radial-gradient(ellipse at top,color-mix(in srgb,var(--cc) 30%,transparent) 0%,transparent 70%); pointer-events:none; z-index:-1; }
-.pseg { flex:1; height:2px; border-radius:1px; background:rgba(255,255,255,0.12); position:relative; overflow:hidden; }
-.pseg::after { content:''; position:absolute; inset:0; background:var(--cc,#e8334a); transform:scaleX(0); transform-origin:left; transition:transform 0.25s ease; }
-.pseg.done::after, .pseg.active::after { transform:scaleX(1); }
-.v-feed { flex:1; overflow:hidden; position:relative; clip-path:inset(0); }
-.v-track { display:flex; flex-direction:column; will-change:transform; }
-.card {
-  width:100%; flex-shrink:0; background:#0c0c0c; display:flex; flex-direction:column;
-  overflow:hidden; position:relative;
-  scroll-margin-top: 80px;
-}
-.card.target-highlight {
-  background: linear-gradient(135deg, #fff3cd22 0%, #ffeaa722 100%) !important;
-  box-shadow: 0 0 30px rgba(255, 193, 7, 0.4);
-  border: 2px solid #f39c12;
-  animation: pulse-highlight 2s ease-in-out;
-}
-@keyframes pulse-highlight {
-  0%, 100% { box-shadow: 0 0 30px rgba(255, 193, 7, 0.4); }
-  50% { box-shadow: 0 0 50px rgba(255, 193, 7, 0.6); }
-}
-.card-content { flex:1; display:flex; flex-direction:column; padding:36px 20px 22px; min-height:0; position:relative; z-index:1; }
-.card-toprow { display:flex; align-items:center; justify-content:space-between; margin-bottom:28px; flex-shrink:0; }
-.cat-pill { display:inline-flex; align-items:center; gap:7px; background:#1c1c1e; border-radius:8px; padding:7px 12px 7px 10px; font-size:11.5px; font-weight:700; letter-spacing:0.07em; color:#d0d0d0; text-transform:uppercase; line-height:1; }
-.pill-icon { width:16px; height:16px; background:#2e2e30; border-radius:3px; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-.pill-icon svg { display:block; }
-.card-date { display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:500; color:#666; letter-spacing:0.01em; }
-.card-headline { font-size:28px; font-weight:800; line-height:1.18; color:#fff; letter-spacing:-0.03em; margin-bottom:20px; flex-shrink:0; }
-.card-summary { font-size:15.5px; font-weight:400; line-height:1.62; color:#6b6b6b; flex:1; overflow:hidden; display:-webkit-box; -webkit-line-clamp:7; -webkit-box-orient:vertical; }
-.card-divider { height:1px; background:#1e1e1e; margin:20px 0 16px; flex-shrink:0; }
-.card-footer { display:flex; align-items:center; justify-content:space-between; flex-shrink:0; }
-.src-chip { display:inline-flex; align-items:center; gap:6px; background:#181818; border:1px solid #282828; border-radius:9px; padding:8px 13px; font-size:12.5px; font-weight:600; color:#c0c0c0; text-decoration:none; letter-spacing:0.005em; line-height:1; }
-.src-chip-sep { color:#3a3a3a; font-weight:400; }
-.src-chip-pg { color:#555; font-weight:500; }
-.src-chip-ext { margin-left:2px; }
-.src-chip-ext svg { display:block; }
-.info-btn { width:36px; height:36px; border-radius:50%; border:1.5px solid #252525; background:#141414; display:flex; align-items:center; justify-content:center; color:#555; flex-shrink:0; }
+.cat-panel { flex-shrink: 0; width: 100vw; height: 100%; display: flex; flex-direction: column; overflow: hidden; }
+.progress-row { flex-shrink: 0; height: 70px; display: flex; align-items: center; gap: 4px; padding: 0 18px 0 68px; background: var(--cc); }
+.pseg { flex: 1; height: 4px; background: rgba(255,255,255,0.35); }
+.pseg.done, .pseg.active { background: #fff; }
+.v-feed { flex: 1; min-height: 0; overflow: hidden; position: relative; clip-path: inset(0); }
+.v-track { display: flex; flex-direction: column; will-change: transform; }
+.card { width: 100%; flex-shrink: 0; background: var(--paper); display: flex; flex-direction: column; overflow: hidden; }
+.card.target-highlight .card-body { animation: pulse-highlight 1.5s ease-in-out 2; }
+@keyframes pulse-highlight { 50% { background: #fff0b8; } }
+.card-hero { flex-shrink: 0; background: var(--cc); color: #fff; padding: 8px max(22px, calc((100% - 640px) / 2)) 26px; }
+.card-toprow { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+.cat-pill { background: #fff; color: var(--cc); padding: 6px 11px; font-size: 11px; font-weight: 800; letter-spacing: 0.12em; }
+.card-date { font-size: 12px; font-weight: 600; }
+.card-headline { font-family: var(--serif); font-size: clamp(25px, 7vw, 40px); font-weight: 900; line-height: 1.14; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; }
+.card-body { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 22px max(22px, calc((100% - 640px) / 2)) 20px; }
+.summary-wrap { flex: 1; min-height: 0; overflow: hidden; }
+.card-summary { font-family: var(--body); font-size: 18px; line-height: 1.6; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; }
+.card-summary::first-letter { float: left; font-family: var(--serif); font-size: 56px; font-weight: 900; line-height: 0.95; padding: 3px 8px 0 0; color: var(--cc); }
+.card-footer { flex-shrink: 0; display: flex; align-items: center; border-top: 3px solid var(--cc); padding-top: 14px; margin-top: 14px; }
+.src-chip { display: inline-flex; align-items: center; gap: 7px; background: var(--cc); color: #fff; border-radius: 3px; padding: 11px 15px; font-size: 13px; font-weight: 700; text-decoration: none; }
 
-.back-btn {
-  position: fixed; top: 16px; left: 16px; z-index: 500;
-  width: 38px; height: 38px; border-radius: 50%;
-  background: rgba(20,20,20,0.72); backdrop-filter: blur(10px);
-  border: 1px solid rgba(255,255,255,0.08);
-  display: flex; align-items: center; justify-content: center; color: #ddd;
-}
+.back-btn { position: fixed; top: 16px; left: 16px; z-index: 500; width: 38px; height: 38px; border-radius: 50%; background: #fff; color: var(--ink); box-shadow: 0 3px 12px rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; }
 
-.cat-flash { position:fixed; inset:0; z-index:600; pointer-events:none; opacity:0; transition:opacity 0.12s; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:8px; }
-.cat-flash.on { opacity:1; }
-.cf-icon { font-size:34px; }
-.cf-name { font-size:22px; font-weight:900; letter-spacing:-0.03em; text-transform:uppercase; }
-.hint { position:fixed; display:flex; flex-direction:column; align-items:center; gap:5px; pointer-events:none; z-index:400; opacity:0; transition:opacity 0.6s ease; }
-.hint.visible { opacity:1; }
-.hint.gone { opacity:0 !important; transition:opacity 0.4s; }
-.hint-pill { font-size:10px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.55); background:rgba(255,255,255,0.07); backdrop-filter:blur(10px); padding:5px 13px; border-radius:100px; border:1px solid rgba(255,255,255,0.09); }
-.hint-arr { font-size:16px; color:rgba(255,255,255,0.4); }
-.h-up { bottom:28px; left:50%; transform:translateX(-50%); animation:bUp 2s ease-in-out infinite; }
-.h-right { top:50%; right:14px; transform:translateY(-50%); animation:bRight 2s ease-in-out infinite 0.6s; }
-@keyframes bUp { 0%,100% { bottom:28px; opacity:.65; } 50% { bottom:36px; opacity:1; } }
-@keyframes bRight { 0%,100% { right:14px; opacity:.65; } 50% { right:6px; opacity:1; } }
+.cat-flash { position: fixed; inset: 0; z-index: 600; pointer-events: none; opacity: 0; transition: opacity 0.12s; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 8px; color: #fff; }
+.cat-flash.on { opacity: 1; }
+.cf-icon { font-size: 46px; }
+.cf-name { font-family: var(--serif); font-size: 36px; font-weight: 900; }
+.hint { position: fixed; display: flex; flex-direction: column; align-items: center; gap: 4px; pointer-events: none; z-index: 400; opacity: 0; transition: opacity 0.6s ease; }
+.hint.visible { opacity: 1; }
+.hint.gone { opacity: 0 !important; transition: opacity 0.4s; }
+.hint-pill, .hint-arr { background: var(--ink); color: #fff; border-radius: 100px; }
+.hint-pill { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 6px 13px; }
+.hint-arr { width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; }
+.h-up { bottom: 84px; left: 50%; transform: translateX(-50%); }
+.h-right { top: 55%; right: 12px; }
 
-/* ── Accessibility & responsive ──────────────────────────────────────── */
-button:focus-visible, a:focus-visible { outline: 2px solid #c9a66b; outline-offset: 2px; }
-
+button:focus-visible, a:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
 }
-
-@media (min-width: 640px) {
-  .masthead, .chip-nav, .cat-section { max-width: 640px; margin-inline: auto; }
+@media (min-width: 720px) {
+  .masthead, .chip-nav, .cat-section { max-width: 920px; margin-inline: auto; }
+  .cat-section { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 </style>
 </head>
 <body>
 
-<!-- INDEX SCREEN — default landing page: browsable, category-grouped list -->
+<!-- INDEX SCREEN: default landing page: browsable, category-grouped list -->
 <div class="screen" id="indexScreen">
   <header class="masthead">
     <div class="masthead-row">
       <div>
-        <div class="masthead-kicker">Daily Brief</div>
-        <h1 class="masthead-date" id="mastheadDate"></h1>
+        <h1 class="masthead-kicker">Daily Brief</h1>
+        <div class="masthead-date" id="mastheadDate"></div>
       </div>
       <button class="start-btn" id="startBtn" type="button">
         Start reading
@@ -280,7 +240,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #c9a66b; outline-offs
   <main class="index-list" id="indexList"></main>
 </div>
 
-<!-- READER SCREEN — full-screen swipe deck, opened from the Index -->
+<!-- READER SCREEN: full-screen swipe deck, opened from the Index -->
 <div class="screen" id="readerScreen">
   <button class="back-btn" id="backBtn" type="button" aria-label="Back to index">
     <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L4 8l6 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -294,7 +254,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid #c9a66b; outline-offs
 <script>
 const DIGEST = %%DIGEST_JSON%%;
 const CAT_META = %%CAT_META_JSON%%;
-const DEFAULT_META = { color: "#636e72", icon: "📰" };
+const DEFAULT_META = { color: "#374151", icon: "📰" };
 
 // ── Safety helpers ───────────────────────────────────────────────────────
 // Article text comes from Gemini's reading of the newspaper PDFs, so it is
@@ -303,7 +263,7 @@ const DEFAULT_META = { color: "#636e72", icon: "📰" };
 function esc(str) {
   const d = document.createElement('div');
   d.textContent = str == null ? '' : String(str);
-  return d.innerHTML;
+  return d.innerHTML.replace(/"/g, '&quot;');
 }
 function slugify(s) {
   return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'cat';
@@ -396,7 +356,12 @@ function buildIndex() {
     head.innerHTML = `<span class="sh-icon">${m.icon}</span><span class="sh-name">${esc(cat)}</span><span class="sh-count">${arts.length}</span>`;
     section.appendChild(head);
 
-    arts.forEach(art => section.appendChild(buildRow(art, m)));
+    arts.forEach((art, ai) => {
+      const row = buildRow(art, m);
+      if (ai === 0) row.classList.add('feature');
+      if (ai === 0 && ci === 0) row.classList.add('lead');
+      section.appendChild(row);
+    });
     indexList.appendChild(section);
   });
 
@@ -446,7 +411,7 @@ function setupChipObserver(chips) {
   sections.forEach(s => s && chipObserver.observe(s));
 }
 
-// ── Reader screen (swipe-based; logic unchanged from the original) ──────
+// ── Reader screen (swipe-based) ──────
 let catIdx = 0, vpW = 0, vpH = 0;
 const panels    = [];
 const outer     = document.getElementById('outer');
@@ -506,26 +471,28 @@ function buildCard(art, h, m, cat, articleIndex) {
   card.style.height = h + 'px';
   card.style.setProperty('--cc', m.color);
   card.innerHTML = `
-    <div class="card-content">
+    <div class="card-hero">
       <div class="card-toprow">
-        <div class="cat-pill">
-          <div class="pill-icon"><svg width="10" height="10" viewBox="0 0 10 10" fill="none"><rect x="1" y="1" width="8" height="2" rx="0.6" fill="#888"/><rect x="1" y="4.5" width="5" height="1.5" rx="0.6" fill="#666"/><rect x="1" y="7" width="6" height="1.5" rx="0.6" fill="#666"/></svg></div>
-          ${esc(cat.toUpperCase())}
-        </div>
-        <div class="card-date">
-          <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><rect x="1" y="2.5" width="11" height="9.5" rx="1.8" stroke="#555" stroke-width="1.2"/><path d="M4.5 1v3M8.5 1v3" stroke="#555" stroke-width="1.2" stroke-linecap="round"/><path d="M1 6h11" stroke="#555" stroke-width="1.2"/></svg>
-          ${esc(DIGEST.date)}
-        </div>
+        <div class="cat-pill">${esc(cat.toUpperCase())}</div>
+        <div class="card-date">${esc(DIGEST.date)}</div>
       </div>
       <div class="card-headline">${esc(art.headline)}</div>
-      <div class="card-summary">${esc(art.summary)}</div>
-      <div class="card-divider"></div>
+    </div>
+    <div class="card-body">
+      <div class="summary-wrap"><div class="card-summary">${esc(art.summary)}</div></div>
       <div class="card-footer">
-        ${src ? `<a class="src-chip" href="${href}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(src.newspaper)}<span class="src-chip-sep">&middot;</span><span class="src-chip-pg">Pg ${src.page || 1}</span><span class="src-chip-ext"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M3.5 7.5L7.5 3.5M7.5 3.5H5M7.5 3.5V6" stroke="#555" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>` : '<div></div>'}
-        <div class="info-btn"><svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="7.5" r="6.5" stroke="#444" stroke-width="1.3"/><circle cx="7.5" cy="4.5" r="0.8" fill="#555"/><path d="M7.5 7v4" stroke="#555" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+        ${src ? `<a class="src-chip" href="${esc(href)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(src.newspaper)} &middot; Pg ${esc(src.page || 1)} &#8599;</a>` : ''}
       </div>
     </div>`;
   return card;
+}
+
+// Show only whole lines of the summary, whatever the screen height.
+function fitSummaries() {
+  document.querySelectorAll('.card-summary').forEach(el => {
+    const line = parseFloat(getComputedStyle(el).lineHeight);
+    el.style.webkitLineClamp = Math.max(1, Math.floor(el.parentElement.clientHeight / line));
+  });
 }
 
 function buildPRow(ci) {
@@ -591,8 +558,8 @@ function goCat(idx, animated = true) {
   hTrack.style.transform = `translateX(${-catIdx * vpW}px)`;
   if (animated && idx !== prev) {
     const m = CAT_META[sortedCats[idx]] || DEFAULT_META;
-    catFlash.style.background = m.color + '18';
-    cfIcon.textContent = m.icon; cfName.textContent = sortedCats[idx]; cfName.style.color = m.color;
+    catFlash.style.background = m.color + 'f2';
+    cfIcon.textContent = m.icon; cfName.textContent = sortedCats[idx];
     catFlash.classList.add('on'); setTimeout(() => catFlash.classList.remove('on'), 500);
   }
   dismiss();
@@ -606,7 +573,7 @@ function dismiss() {
 }
 
 // Hints are scheduled once, the first time the reader ever opens (not on
-// page load) — the parent #readerScreen sits at opacity:0 while inactive,
+// page load). The parent #readerScreen sits at opacity:0 while inactive,
 // so even if this timer fires while the index is showing, the hint stays
 // invisible; it will simply appear next time the reader is open.
 let hintsInitialized = false;
@@ -619,12 +586,12 @@ function initHintsOnce() {
       localStorage.setItem(KEY, '1');
       setTimeout(() => { if (!dismissed) { hintUp.classList.add('visible'); hintRight.classList.add('visible'); } }, 2500);
     }
-  } catch (e) { /* localStorage unavailable (e.g. private browsing) — skip hints */ }
+  } catch (e) { /* localStorage unavailable (e.g. private browsing), so skip hints */ }
 }
 
 backBtn.addEventListener('click', closeReader);
 
-// ── Gestures — scoped to #outer, so they're automatically inert whenever
+// ── Gestures: scoped to #outer, so they're automatically inert whenever
 // the reader screen is inactive (pointer-events:none redirects hit-testing
 // to the Index screen beneath it; no extra guard needed). ──────────────────
 let tsX = 0, tsY = 0, tcX = 0, tcY = 0, axis = null, drag = false;
@@ -696,6 +663,7 @@ window.addEventListener('resize', () => {
     p.vTrack.style.transition = 'none';
     p.vTrack.style.transform = `translateY(${-p.artIdx * h}px)`;
   });
+  fitSummaries();
 });
 
 // ── Init ──────────────────────────────────────────────────────────────────
@@ -706,6 +674,8 @@ window.addEventListener('resize', () => {
 function init() {
   buildIndex();
   buildAllReaderPanels();
+  fitSummaries();
+  if (document.fonts) document.fonts.ready.then(fitSummaries);
 
   const hash  = window.location.hash;
   const rawId = hash.startsWith('#article-') ? hash.slice(9) : (hash ? hash.slice(1) : '');
@@ -743,8 +713,8 @@ def generate_html(data: dict) -> str:
     }
 
     html = PAGE_TEMPLATE
-    html = html.replace("%%DATE_STR%%", date_str)
+    html = html.replace("%%DATE_STR%%", html_lib.escape(str(date_str)))
     html = html.replace("%%FAVICON%%", FAVICON_SVG)
     html = html.replace("%%CAT_META_JSON%%", json.dumps(CATEGORY_META, ensure_ascii=False))
-    html = html.replace("%%DIGEST_JSON%%", json.dumps(digest_payload, ensure_ascii=False))
+    html = html.replace("%%DIGEST_JSON%%", json.dumps(digest_payload, ensure_ascii=False).replace("</", "<\\/"))
     return html
